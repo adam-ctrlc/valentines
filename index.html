@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Will you be my Valentine?</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <span
+      class="material-symbols-rounded bg-heart"
+      style="
+        top: 10%;
+        left: 10%;
+        font-variation-settings: &quot;FILL&quot; 1;
+        --size: 8rem;
+        animation-delay: 0s;
+      "
+      >favorite</span
+    >
+    <span
+      class="material-symbols-rounded bg-heart"
+      style="
+        top: 70%;
+        left: 80%;
+        font-variation-settings: &quot;FILL&quot; 1;
+        --size: 7rem;
+        animation-delay: 1.5s;
+      "
+      >favorite</span
+    >
+    <span
+      class="material-symbols-rounded bg-heart"
+      style="
+        top: 20%;
+        left: 75%;
+        font-variation-settings: &quot;FILL&quot; 1;
+        --size: 5rem;
+        animation-delay: 3s;
+      "
+      >favorite</span
+    >
+    <span
+      class="material-symbols-rounded bg-heart"
+      style="
+        top: 60%;
+        left: 15%;
+        font-variation-settings: &quot;FILL&quot; 1;
+        --size: 6rem;
+        animation-delay: 2s;
+      "
+      >favorite</span
+    >
+
+    <div class="main-card" id="main-card">
+      <div
+        id="ask-section"
+        style="
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          gap: 2.5rem;
+          width: 100%;
+        "
+      >
+        <div class="icon-container">
+          <span class="material-symbols-rounded">favorite</span>
+        </div>
+
+        <h1 id="valentine-title">Will you be my Valentine?</h1>
+
+        <div class="button-group" id="button-group">
+          <button id="yesBtn">
+            <span class="material-symbols-rounded">check_circle</span>
+            Yes
+          </button>
+          <button id="noBtn">
+            <span class="material-symbols-rounded">cancel</span>
+            No
+          </button>
+        </div>
+      </div>
+
+      <div id="success-message">
+        <span class="material-symbols-rounded celebrate-icon">celebration</span>
+        <h2>Yay! 🎉</h2>
+        <p id="success-text">I knew you would say yes!</p>
+      </div>
+    </div>
+
+    <button id="createOwnBtn" class="create-btn">
+      <span class="material-symbols-rounded">share</span>
+      Send to someone
+    </button>
+
+    <div id="create-modal">
+      <div class="modal-content">
+        <span class="material-symbols-rounded close-modal" id="closeModal"
+          >close</span
+        >
+        <h2>Create a Valentine</h2>
+        <p>
+          Enter your Valentine's name to generate a custom link you can send
+          them!
+        </p>
+        <input
+          type="text"
+          id="valentineNameInput"
+          placeholder="e.g. Maria"
+          autocomplete="off"
+        />
+        <button class="copy-btn" id="copyLinkBtn">
+          <span class="material-symbols-rounded">content_copy</span>
+          Copy Link
+        </button>
+      </div>
+    </div>
+
+    <div id="confetti-wrapper"></div>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
